@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Renovart – Pintura e Reformas em Londrina | Transformando Espaços, Renovando Sonhos</title>
+<meta name="description" content="Renovart: pintura residencial, comercial e industrial, reformas em geral, hidrojateamento de fachadas e limpeza de painéis e toldos em Londrina e região. Mais de 20 anos de experiência. Orçamento sem compromisso pelo WhatsApp (43) 99624-7150.">
+<meta property="og:title" content="Renovart – Pintura e Reformas em Londrina">
+<meta property="og:description" content="Transformando Espaços, Renovando Sonhos. Mais de 20 anos de experiência em pintura predial, industrial, comercial e residencial.">
+<meta property="og:image" content="logo.png">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HousePainter",
+  "name": "Renovart Prestação de Serviços",
+  "slogan": "Transformando Espaços, Renovando Sonhos.",
+  "telephone": "+55 43 99624-7150",
+  "email": "renovartoficial@gmail.com",
+  "founder": {"@type": "Person", "name": "Roberto Martins"},
+  "areaServed": ["Londrina", "Região de Londrina - PR"],
+  "address": {"@type": "PostalAddress", "addressLocality": "Londrina", "addressRegion": "PR", "addressCountry": "BR"}
+}
+</script>
+<style>
+  :root{
+    --navy:#0a1a3a;
+    --navy-deep:#02142a;
+    --navy-mid:#12264e;
+    --yellow:#f5b301;
+    --yellow-soft:#ffc72c;
+    --white:#ffffff;
+    --off:#f4f5f8;
+    --ink:#1c2333;
+    --muted:#5a6478;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(2,20,42,.14);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Montserrat',sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .container{width:min(1140px,92%);margin:0 auto}
+  section{padding:72px 0}
+  h2.sec-title{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;color:var(--navy);text-transform:uppercase;letter-spacing:.5px}
+  h2.sec-title span{color:var(--yellow)}
+  .sec-sub{font-family:'Caveat',cursive;font-size:1.6rem;color:var(--yellow);font-weight:700}
+  .kicker{display:inline-block;background:var(--navy);color:var(--yellow);font-size:.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+
+  /* ===== Topbar ===== */
+  .topbar{background:var(--yellow);color:var(--navy);font-size:.85rem;font-weight:700;text-align:center;padding:7px 10px}
+  .topbar a{text-decoration:underline}
+
+  /* ===== Header ===== */
+  header{position:sticky;top:0;z-index:50;background:var(--navy-deep);box-shadow:0 2px 14px rgba(0,0,0,.35)}
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+  .brand img{height:56px;width:auto}
+  .nav-links{display:flex;gap:26px;align-items:center;list-style:none}
+  .nav-links a{color:#dfe5f0;font-weight:600;font-size:.92rem;transition:color .2s}
+  .nav-links a:hover{color:var(--yellow)}
+  .btn{display:inline-flex;align-items:center;gap:9px;font-weight:800;border-radius:999px;padding:13px 26px;transition:transform .15s ease, box-shadow .15s ease;cursor:pointer;border:none;font-family:inherit;font-size:.95rem}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+  .btn-wa{background:#25d366;color:#fff}
+  .btn-yellow{background:var(--yellow);color:var(--navy)}
+  .btn-outline{border:2px solid var(--yellow);color:var(--yellow);background:transparent}
+  .nav .btn{padding:10px 20px;font-size:.85rem}
+  .hamburger{display:none;background:none;border:none;color:var(--yellow);font-size:1.8rem;cursor:pointer}
+
+  /* ===== Hero ===== */
+  .hero{background:linear-gradient(160deg,var(--navy-deep) 0%,var(--navy) 55%,var(--navy-mid) 100%);color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-140px;top:-140px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(245,179,1,.16),transparent 70%)}
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;position:relative;z-index:1}
+  .hero h1{font-size:clamp(1.9rem,4.5vw,3.1rem);font-weight:900;line-height:1.15;text-transform:uppercase}
+  .hero h1 em{font-style:normal;color:var(--yellow)}
+  .hero .script{font-family:'Caveat',cursive;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--yellow-soft);margin:14px 0 10px}
+  .hero p.lead{color:#c6cede;max-width:520px;margin-bottom:28px}
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(245,179,1,.35);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .hero-card img{width:100%;height:100%;object-fit:cover}
+  .hero-badges{display:flex;gap:26px;flex-wrap:wrap;margin-top:38px}
+  .badge{display:flex;flex-direction:column}
+  .badge b{font-size:1.7rem;color:var(--yellow);font-weight:900}
+  .badge span{font-size:.8rem;color:#c6cede;text-transform:uppercase;letter-spacing:1px}
+
+  /* ===== Services ===== */
+  .services{background:var(--off)}
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 46px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+  .card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s}
+  .card:hover{transform:translateY(-5px)}
+  .card .thumb{height:180px;overflow:hidden}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .card .body{padding:22px;flex:1;display:flex;flex-direction:column}
+  .card h3{color:var(--navy);font-size:1.05rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+  .card h3 span{color:var(--yellow)}
+  .card p{font-size:.92rem;color:var(--muted);flex:1}
+  .card a{margin-top:16px;color:var(--navy);font-weight:800;font-size:.85rem;text-transform:uppercase;letter-spacing:.5px}
+  .card a:hover{color:var(--yellow)}
+  .thumb-icon{height:180px;background:linear-gradient(150deg,var(--navy),var(--navy-mid));display:flex;align-items:center;justify-content:center;font-size:4rem}
+
+  /* ===== Before/After ===== */
+  .before-after{background:var(--navy-deep);color:#fff}
+  .ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+  .ba-grid h2{color:#fff}
+  .ba-grid h2 span{color:var(--yellow)}
+  .ba-grid p{color:#c6cede;margin:16px 0 26px}
+  .ba-img{border-radius:var(--radius);overflow:hidden;border:2px solid rgba(245,179,1,.4);box-shadow:var(--shadow)}
+  .check-list{list-style:none;margin:0 0 26px}
+  .check-list li{padding-left:32px;position:relative;margin-bottom:12px;color:#e8ecf4;font-weight:600;font-size:.95rem}
+  .check-list li::before{content:"✔";position:absolute;left:0;top:0;color:var(--yellow);font-weight:900}
+
+  /* ===== Values ===== */
+  .values .cards{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+  .value{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:30px 24px;text-align:center;border-top:4px solid var(--yellow)}
+  .value .ico{width:62px;height:62px;border-radius:50%;background:var(--navy);color:var(--yellow);display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin:0 auto 16px}
+  .value h3{color:var(--navy);font-size:1rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+  .value p{font-size:.9rem;color:var(--muted)}
+
+  /* ===== About ===== */
+  .about{background:var(--off)}
+  .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+  .about-photo{position:relative}
+  .about-photo img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .about-photo .tag{position:absolute;left:18px;bottom:18px;background:var(--yellow);color:var(--navy);font-weight:800;padding:10px 18px;border-radius:10px;font-size:.9rem;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+  .about h2{margin-bottom:6px}
+  .about p{color:var(--muted);margin-bottom:14px}
+  .about blockquote{border-left:4px solid var(--yellow);padding:6px 0 6px 18px;font-style:italic;color:var(--navy);font-weight:600;margin:20px 0}
+
+  /* ===== FAQ ===== */
+  .faq details{background:#fff;border-radius:12px;box-shadow:var(--shadow);margin-bottom:14px;overflow:hidden}
+  .faq summary{cursor:pointer;padding:20px 24px;font-weight:700;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center}
+  .faq summary::after{content:"+";color:var(--yellow);font-size:1.5rem;font-weight:900;transition:transform .2s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq .ans{padding:0 24px 20px;color:var(--muted);font-size:.95rem}
+
+  /* ===== Contact ===== */
+  .contact{background:linear-gradient(160deg,var(--navy-deep),var(--navy-mid));color:#fff}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+  .contact h2{color:#fff}
+  .contact h2 span{color:var(--yellow)}
+  .contact p{color:#c6cede}
+  .c-item{display:flex;gap:14px;align-items:flex-start;margin-top:22px}
+  .c-item .ico{width:46px;height:46px;flex:none;border-radius:50%;background:var(--yellow);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+  .c-item b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:1px;color:var(--yellow)}
+  .c-item a{color:#fff;font-weight:700}
+  .c-item a:hover{color:var(--yellow)}
+  form{background:#fff;border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+  form h3{color:var(--navy);font-weight:800;margin-bottom:6px}
+  form .hint{color:var(--muted);font-size:.85rem;margin-bottom:18px}
+  label{display:block;font-size:.8rem;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.5px;margin:14px 0 6px}
+  input,select,textarea{width:100%;padding:12px 14px;border:1.5px solid #d7dbe4;border-radius:10px;font-family:inherit;font-size:.95rem;color:var(--ink);background:#fbfcfe}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--yellow)}
+  form .btn{width:100%;justify-content:center;margin-top:20px}
+
+  /* ===== Footer ===== */
+  footer{background:var(--navy-deep);color:#9aa6bc;padding:38px 0;font-size:.88rem}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .foot img{height:46px}
+  .foot .fiel{font-family:'Caveat',cursive;font-size:1.4rem;color:var(--yellow)}
+
+  /* ===== Floating WhatsApp ===== */
+  .wa-float{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35);animation:pulse 2.2s infinite}
+  .wa-float svg{width:32px;height:32px;fill:#fff}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+  /* ===== Mobile ===== */
+  @media (max-width:880px){
+    section{padding:56px 0}
+    .hero{padding:56px 0 64px}
+    .hero-grid,.ba-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
+    .about-grid{grid-template-columns:1fr}
+    .about-photo{max-width:340px}
+    .nav-links{position:absolute;top:100%;left:0;right:0;background:var(--navy-deep);flex-direction:column;padding:18px 0;gap:16px;display:none;box-shadow:0 12px 20px rgba(0,0,0,.35)}
+    .nav-links.open{display:flex}
+    .hamburger{display:block}
+    .nav .btn-wa{display:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">🎨 Orçamento GRÁTIS e sem compromisso — chame no WhatsApp: <a href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Renovart%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">(43) 99624-7150</a></div>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#inicio"><img src="logo.png" alt="Renovart Prestação de Serviços"></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#resultados">Antes e Depois</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a class="btn btn-wa" href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Renovart%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">WhatsApp</a>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menu">☰</button>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div>
+      <span class="kicker" style="background:rgba(245,179,1,.15)">Pintura e Reformas • Londrina e Região</span>
+      <h1>A fachada da sua empresa é o seu cartão de visita. <em>Renovar é preciso.</em></h1>
+      <div class="script">Transformando Espaços, Renovando Sonhos.</div>
+      <p class="lead">Pintura residencial, comercial e industrial, reformas em geral, hidrojateamento de fachadas e limpeza de painéis e toldos — com mais de 20 anos de experiência e compromisso com a qualidade.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Renovart%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">📱 Pedir orçamento grátis</a>
+        <a class="btn btn-outline" href="#servicos">Ver serviços</a>
+      </div>
+      <div class="hero-badges">
+        <div class="badge"><b>+20</b><span>anos de experiência</span></div>
+        <div class="badge"><b>100%</b><span>compromisso com prazos</span></div>
+        <div class="badge"><b>Grátis</b><span>orçamento sem compromisso</span></div>
+      </div>
+    </div>
+    <div class="hero-card"><img src="ANTES_DEPOIS.jpg" alt="Fachada antes e depois da renovação pela Renovart"></div>
+  </div>
+</section>
+
+<section class="services" id="servicos">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-sub">O que fazemos por você</div>
+      <h2 class="sec-title">Nossos <span>Serviços</span></h2>
+      <p style="color:var(--muted);margin-top:10px">Soluções completas para residências, comércios e indústrias — do reparo à renovação total.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="thumb"><img src="PINTURA.jpg" alt="Pintura e restauração de paredes"></div>
+        <div class="body">
+          <h3>Restauração e <span>Pintura</span></h3>
+          <p>Pintura residencial, comercial e industrial. Mais vida, proteção e valorização para o seu imóvel.</p>
+          <a href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20pintura." target="_blank" rel="noopener">Pedir orçamento →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb"><img src="HIDRO.jpg" alt="Hidrojateamento de fachada"></div>
+        <div class="body">
+          <h3>Hidrojateamento de <span>Fachada</span></h3>
+          <p>Remoção de sujeiras, mofo, poluição e resíduos. Sua fachada renovada e valorizada.</p>
+          <a href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20hidrojateamento%20de%20fachada." target="_blank" rel="noopener">Pedir orçamento →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb"><img src="TOLDOS.jpg" alt="Limpeza de painéis e toldos"></div>
+        <div class="body">
+          <h3>Limpeza de <span>Painéis e Toldos</span></h3>
+          <p>Deixe sua fachada limpa, bonita e bem cuidada — a primeira impressão que fica para seus clientes.</p>
+          <a href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20limpeza%20de%20pain%C3%A9is%20e%20toldos." target="_blank" rel="noopener">Pedir orçamento →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb"><img src="REFORMAS.jpg" alt="Reformas em geral"></div>
+        <div class="body">
+          <h3>Reformas em <span>Geral</span></h3>
+          <p>Soluções completas para residências, comércios e indústrias, do início ao acabamento.</p>
+          <a href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20reforma." target="_blank" rel="noopener">Pedir orçamento →</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="thumb-icon">🔧</div>
+        <div class="body">
+          <h3>Marido de <span>Aluguel</span></h3>
+          <p>Pequenos reparos e manutenções do dia a dia, feitos com capricho, agilidade e preço justo.</p>
+          <a href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Preciso%20de%20um%20servi%C3%A7o%20de%20marido%20de%20aluguel." target="_blank" rel="noopener">Pedir orçamento →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="before-after" id="resultados">
+  <div class="container ba-grid">
+    <div class="ba-img"><img src="ANTES_DEPOIS.jpg" alt="Antes e depois: fachada comercial renovada pela Renovart"></div>
+    <div>
+      <div class="sec-sub">Qualidade que transforma</div>
+      <h2 class="sec-title">Resultado que <span>permanece</span></h2>
+      <p>Uma fachada renovada muda a forma como clientes, moradores e visitantes enxergam o seu imóvel. Veja a diferença que um trabalho bem feito entrega.</p>
+      <ul class="check-list">
+        <li>Qualidade e segurança em cada detalhe</li>
+        <li>Equipe especializada, com experiência desde os anos 90</li>
+        <li>Compromisso com prazos combinados</li>
+        <li>Preços justos e transparentes</li>
+      </ul>
+      <a class="btn btn-yellow" href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Quero%20renovar%20a%20fachada%20do%20meu%20im%C3%B3vel." target="_blank" rel="noopener">Quero esse resultado</a>
+    </div>
+  </div>
+</section>
+
+<section class="values">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-sub">Por que escolher a Renovart?</div>
+      <h2 class="sec-title">Nossos <span>Compromissos</span></h2>
+    </div>
+    <div class="cards">
+      <div class="value"><div class="ico">🛡️</div><h3>Qualidade</h3><p>Em cada detalhe, do preparo da superfície ao acabamento final.</p></div>
+      <div class="value"><div class="ico">⏰</div><h3>Pontualidade</h3><p>Prazos que você pode confiar, com planejamento e organização.</p></div>
+      <div class="value"><div class="ico">🤝</div><h3>Compromisso</h3><p>Dedicação e responsabilidade com o seu projeto, do começo ao fim.</p></div>
+      <div class="value"><div class="ico">💰</div><h3>Preço Justo</h3><p>Orçamento transparente, sem surpresas e sem compromisso.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="sobre">
+  <div class="container about-grid">
+    <div class="about-photo">
+      <img src="DONO_WEB.jpg" alt="Roberto Martins, fundador da Renovart">
+      <div class="tag">Roberto Martins • Fundador</div>
+    </div>
+    <div>
+      <div class="sec-sub">Nossa história</div>
+      <h2 class="sec-title">Mais de 20 anos <span>colorindo sonhos</span></h2>
+      <p>A Renovart nasce de uma trajetória construída na prática. Desde a década de 1990, Roberto Martins atuou como pintor e encarregado em grandes empresas, participando e dando vida a grandes projetos de pintura predial, industrial, comercial e residencial.</p>
+      <p>Com mais de 20 anos de experiência, entre erros e acertos, sempre acreditamos que é possível fazer o melhor. Agora, iniciamos uma nova etapa: encarar novos desafios com dedicação, responsabilidade e compromisso com a qualidade.</p>
+      <blockquote>"Pintura é vida, pintura é renovação e pintura é valorização. Juntos, podemos colorir empreendimentos, cidades e sonhos."</blockquote>
+      <a class="btn btn-yellow" href="https://wa.me/5543996247150?text=Ol%C3%A1%2C%20Roberto!%20Vim%20pelo%20site%20da%20Renovart." target="_blank" rel="noopener">Falar com o Roberto</a>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="container" style="max-width:820px">
+    <div class="sec-head">
+      <div class="sec-sub">Dúvidas frequentes</div>
+      <h2 class="sec-title">Perguntas e <span>Respostas</span></h2>
+    </div>
+    <details>
+      <summary>O orçamento é realmente gratuito?</summary>
+      <div class="ans">Sim! Fazemos a visita, avaliamos o serviço e apresentamos um orçamento claro e sem compromisso. Você só fecha se fizer sentido para você.</div>
+    </details>
+    <details>
+      <summary>Quais regiões vocês atendem?</summary>
+      <div class="ans">Atendemos Londrina e região. Entre em contato pelo WhatsApp e informe sua cidade — vamos verificar a disponibilidade para o seu projeto.</div>
+    </details>
+    <details>
+      <summary>Vocês atendem empresas e condomínios?</summary>
+      <div class="ans">Sim. Trabalhamos com pintura residencial, comercial, predial e industrial, além de hidrojateamento e limpeza de fachadas para empresas e condomínios.</div>
+    </details>
+    <details>
+      <summary>A pintura atrapalha o funcionamento do meu negócio?</summary>
+      <div class="ans">Planejamos o trabalho para minimizar impactos, com etapas organizadas e horários combinados. Pontualidade e organização fazem parte do nosso compromisso.</div>
+    </details>
+    <details>
+      <summary>Como acompanho o andamento do serviço?</summary>
+      <div class="ans">Você recebe retorno direto do responsável pelo projeto, com comunicação clara sobre cada etapa, do preparo ao acabamento final.</div>
+    </details>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="container contact-grid">
+    <div>
+      <div class="sec-sub">Fale com a gente</div>
+      <h2 class="sec-title">Peça seu <span>orçamento</span></h2>
+      <p>Atendimento profissional e orçamento sem compromisso. Chame no WhatsApp ou preencha o formulário — respondemos rápido!</p>
+      <div class="c-item">
+        <div class="ico">📱</div>
+        <div><b>WhatsApp</b><a href="https://wa.me/5543996247150" target="_blank" rel="noopener">(43) 99624-7150</a></div>
+      </div>
+      <div class="c-item">
+        <div class="ico">📞</div>
+        <div><b>Telefone</b><a href="tel:+5543991678362">(43) 99167-8362</a></div>
+      </div>
+      <div class="c-item">
+        <div class="ico">✉️</div>
+        <div><b>E-mail</b><a href="mailto:renovartoficial@gmail.com">renovartoficial@gmail.com</a></div>
+      </div>
+      <div class="c-item">
+        <div class="ico">📍</div>
+        <div><b>Atendimento</b><span style="font-weight:700">Londrina - PR e região</span></div>
+      </div>
+    </div>
+    <form id="waForm">
+      <h3>Orçamento rápido pelo WhatsApp</h3>
+      <p class="hint">Preencha e clique em enviar: sua mensagem já chega pronta no nosso WhatsApp.</p>
+      <label for="nome">Seu nome</label>
+      <input id="nome" type="text" placeholder="Ex.: Maria Silva" required>
+      <label for="servico">Serviço desejado</label>
+      <select id="servico">
+        <option>Pintura residencial</option>
+        <option>Pintura comercial / industrial</option>
+        <option>Hidrojateamento de fachada</option>
+        <option>Limpeza de painéis e toldos</option>
+        <option>Reformas em geral</option>
+        <option>Marido de aluguel</option>
+        <option>Outro</option>
+      </select>
+      <label for="msg">Conte um pouco sobre o serviço</label>
+      <textarea id="msg" rows="3" placeholder="Ex.: Preciso pintar a fachada de uma loja no centro de Londrina..."></textarea>
+      <button class="btn btn-wa" type="submit">📱 Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot">
+    <img src="logo.png" alt="Renovart">
+    <div>© <span id="ano"></span> Renovart Prestação de Serviços • Londrina - PR<br>Transformando Espaços, Renovando Sonhos.</div>
+    <div class="fiel">Deus é Fiel!</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5543996247150?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Renovart%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 .8C7.6.8.8 7.6.8 16c0 2.7.7 5.3 2 7.6L.8 31.2l7.8-2c2.2 1.2 4.7 1.9 7.4 1.9 8.4 0 15.2-6.8 15.2-15.1S24.4.8 16 .8zm0 27.6c-2.4 0-4.7-.6-6.7-1.8l-.5-.3-4.6 1.2 1.2-4.5-.3-.5c-1.3-2-2-4.4-2-6.9C3.1 8.9 8.9 3.1 16 3.1S28.9 8.9 28.9 16 23.1 28.4 16 28.4zm7.1-9.3c-.4-.2-2.3-1.1-2.6-1.3-.4-.1-.6-.2-.9.2-.3.4-1 1.3-1.2 1.5-.2.3-.4.3-.8.1-.4-.2-1.6-.6-3.1-1.9-1.1-1-1.9-2.3-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.6-.7.2-.2.3-.4.4-.7.1-.3.1-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.8c-.3 0-.7.1-1.1.5-.4.4-1.4 1.4-1.4 3.4s1.5 3.9 1.7 4.2c.2.3 2.9 4.5 7.1 6.3 1 .4 1.8.7 2.4.9 1 .3 1.9.3 2.6.2.8-.1 2.3-1 2.7-1.9.3-.9.3-1.7.2-1.9-.1-.2-.4-.3-.8-.5z"/></svg>
+</a>
+
+<script>
+  document.getElementById('ano').textContent = new Date().getFullYear();
+  const burger = document.getElementById('hamburger');
+  const links = document.getElementById('navLinks');
+  burger.addEventListener('click', () => links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+  document.getElementById('waForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    const nome = document.getElementById('nome').value.trim();
+    const servico = document.getElementById('servico').value;
+    const msg = document.getElementById('msg').value.trim();
+    let texto = 'Olá! Me chamo ' + nome + '. Vim pelo site da Renovart e quero um orçamento de: ' + servico + '.';
+    if (msg) texto += ' Detalhes: ' + msg;
+    window.open('https://wa.me/5543996247150?text=' + encodeURIComponent(texto), '_blank');
+  });
+</script>
+</body>
+</html>
